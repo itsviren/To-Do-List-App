@@ -1,0 +1,127 @@
+*,*::after,*::before{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+.container{
+    width:100%;
+    min-height:100vh;
+    background: linear-gradient(135deg,#153677, #4e085f);
+    padding:10px;
+
+}
+.todo-app{
+    
+    width:100%;
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    border-radius:10px;
+  
+    
+}
+.todo-app h2{
+    color: orange;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+    
+
+}
+.todo-app img{
+    width:50px;
+    padding-left:10px;
+
+}
+.taskinput{
+    
+     width:80%;
+    max-width: 540px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+     background-color: rgba(253, 209, 128, 0.534);
+    border: none;
+    border-radius: 20px;
+
+}
+
+.taskinput input{
+    flex: 1;
+    background-color: transparent;
+    border:none;
+    padding: 10px 20px;
+
+}
+.taskinput button{
+    background-color: rgba(231, 96, 46, 0.815);
+    border:none;
+    width: 60px;
+    border-radius: 20px;
+}
+
+.taskList{
+    padding-top: 20px;
+width:80%;
+    max-width: 540px;
+     display: flex;
+    
+    margin: 0 auto;
+    
+}
+ul{
+    width:100%;
+}
+li{
+    text-decoration: none;
+    list-style: none;
+    padding: 5px;
+    position: relative;
+    width: 100%;
+}
+
+li::before{
+    content:" ";
+     display: inline-block;        /* REQUIRED */
+    width: 20px;
+    height: 20px;                 /* REQUIRED */
+    background-image: url("unchecked.png");
+    background-size: cover;       /* IMPORTANT */
+    background-repeat: no-repeat;
+    margin-right: 20px;
+}
+
+.complete{
+    text-decoration: line-through;
+
+}
+
+.complete::before{
+    content:" ";
+     display: inline-block;        /* REQUIRED */
+    width: 20px;
+    height: 20px;                 /* REQUIRED */
+    background-image: url("checked.png");
+    background-size: cover;       /* IMPORTANT */
+    background-repeat: no-repeat;
+    margin-right: 20px;
+}
+
+ul li span{
+    position: absolute;
+    right: 0;
+    top:5px;
+    width:40px;
+    height: 40px;
+    
+
+}
+.errorMsg{
+    padding-top: 20px;
+    width:80%;
+    max-width: 540px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    display: none;
+}
